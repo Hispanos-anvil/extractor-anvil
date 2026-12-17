@@ -1,0 +1,62 @@
+{
+  "$comment": "Ajustes manuales del extractor. Las claves son nombres de plantilla del juego (PascalCase) salvo donde se indique.",
+
+  "slugOverrides": {
+    "$comment": "Plantilla → slug. Para mantener estables los slugs de assets que el juego ha renombrado.",
+    "TownCraftingArea": "town_crafting_table",
+    "Pickaxe": "pickaxe_weak"
+  },
+
+  "costRowAliases": {
+    "$comment": "Fila de BPBuildSiteCostDataTable → plantilla de obra (…BuildSite), cuando los nombres no coinciden.",
+    "BoatSmallBuildSite": "SmallBoatBuildSite"
+  },
+
+  "buildCostFrom": {
+    "$comment": "Estación → plantilla cuyo coste de construcción usa (estaciones con varias versiones).",
+    "FirepitT1": "Firepit"
+  },
+
+  "iconOverrides": {
+    "$comment": "Plantilla → nombre de textura en Textures/UI, cuando el juego no la enlaza.",
+    "SmallBoat": "BoatSmallIcon"
+  },
+
+  "extraStations": {
+    "$comment": "Slug de item → slugs de estación extra. Los talleres especializados del pueblo refinan en código, no en los datos.",
+    "processed_wood": ["town_crafting_wood"],
+    "processed_stone": ["town_crafting_stone"],
+    "processed_iron": ["town_crafting_metal"]
+  },
+
+  "toolIcons": {
+    "$comment": "Tipo de herramienta del juego → plantilla de la herramienta más básica que lo cumple; se usa su icono. Los niveles (T2) se han deducido de los nombres: bronce = nivel 2.",
+    "Axe": "AxeFlint",
+    "AxeT2": "AxeBronze",
+    "Pickaxe": "PickaxeFlint",
+    "PickaxeT2": "PickaxeBronze",
+    "Knife": "KnifeFlint",
+    "Hammer": "HammerFlint",
+    "Scythe": "Scythe",
+    "Hoe": "Hoe",
+    "FishingPole": "FishingPole"
+  },
+
+  "upgradeRowAliases": {
+    "$comment": "Fila de BPUpgradeCostDataTable → plantilla de la estructura, para filas con el nombre mal escrito en el juego; null = ignorar la fila (estructura que ya no existe).",
+    "FamilyCenterCeilingInteriorTriangularEnd_HighHighLow_Straight": "FamilyCenterCeilingInteriorTriangularEnd_HighHighLow_Straight_T1",
+    "GridFoundationCanalArchStaightT2": "GridFoundationCanalArchStraightT2",
+    "GroupHouseT1": null,
+    "GroupHouseT2": null
+  },
+
+  "upgradeTo": {
+    "$comment": "Estructura → plantilla a la que mejora, cuando el juego no lo enlaza y el nombre no lleva número de nivel.",
+    "FamilyBed": "FamilyBedMulti"
+  },
+
+  "exclude": {
+    "$comment": "Slugs que no se exportan nunca.",
+    "slugs": []
+  }
+}
